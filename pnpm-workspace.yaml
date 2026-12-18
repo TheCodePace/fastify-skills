@@ -3,12 +3,12 @@ packages:
   - "packages/*"
 
 catalog:
-  "@changesets/cli": ^3.0.3
-  "@types/node": ^26.6.4
-  lefthook: ^2.1.17
-  oxfmt: ^0.72.0
-  oxlint: ^1.87.0
-  tsx: ^4.23.15
+  "@changesets/cli": ^3.2.0
+  "@types/node": ^26.6.12
+  lefthook: ^2.3.3
+  oxfmt: ^0.83.0
+  oxlint: ^1.98.0
+  tsx: ^4.23.16
   typescript: ^7.0.2
 
 catalogMode: strict
